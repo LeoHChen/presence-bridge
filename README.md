@@ -6,7 +6,7 @@ A native macOS menu bar app that locks your Mac when your selected Apple Watch o
 
 <img src="Resources/AppIcon-1024.png" width="128" alt="Presence Bridge lock and proximity app icon">
 
-**v0.2.0 in development:** the owner reported successful Apple Watch walk-away locking and automatic return after normal unlock on one Apple Silicon Mac running macOS 27. The updated panel filters unnamed Bluetooth advertisements, remembers and displays the chosen device, shows an in-memory activity history, and can always be reopened from its menu-bar lock icon. Device compatibility and radio reliability vary; calibrate and test your own setup. macOS 13+ build target, Swift/SwiftUI, no third-party dependencies, MIT licensed. Each launch starts in observation mode with Bluetooth and automatic actions off.
+**v0.2.0 in development:** the owner reported successful Apple Watch walk-away locking and automatic return after normal unlock on one Apple Silicon Mac running macOS 27. The updated panel filters unnamed Bluetooth advertisements, remembers and displays the chosen device, shows an in-memory activity history, and can always be reopened from its menu-bar lock icon. Device compatibility and radio reliability vary; calibrate and test your own setup. macOS 13+ build target, Swift/SwiftUI, no third-party dependencies. See the [current license](LICENSE). Each launch starts in observation mode with Bluetooth and automatic actions off.
 
 ## Download and install
 
@@ -14,7 +14,7 @@ The published **v0.1.0** below predates automatic return and the v0.2.0 daily-us
 
 **[Download Presence Bridge 0.1.0 for Mac](https://github.com/LeoHChen/presence-bridge/releases/download/v0.1.0/PresenceBridge-0.1.0-macos-universal.zip)** · **[Release notes and checksums](https://github.com/LeoHChen/presence-bridge/releases/tag/v0.1.0)**
 
-The universal ZIP includes Apple Silicon and Intel code, the app, installation instructions, MIT license, and build information. No Xcode or Swift installation is needed to use the download. Intel hardware and older macOS versions have not been field-tested.
+The v0.1.0 universal ZIP includes Apple Silicon and Intel code, the app, installation instructions, MIT license, and build information. No Xcode or Swift installation is needed to use the download. Intel hardware and older macOS versions have not been field-tested.
 
 1. Expand the ZIP and drag **Presence Bridge.app** to **Applications** before granting permissions.
 2. Open that copy. The published v0.1.0 preview is ad-hoc signed and not notarized. Local v0.2.0 candidates can be Developer ID signed but still require notarization before public distribution. If macOS blocks a build and you choose to trust it, follow Apple's per-app [Open Anyway instructions](https://support.apple.com/en-us/102445). Keep Gatekeeper and SIP enabled.
@@ -105,3 +105,7 @@ To build the universal download from a clean, committed checkout, run `bash scri
 For a user-session LaunchAgent alternative, see [launch at login](docs/launch-at-login.md). Use only one login mechanism. No root daemon or privileged helper is needed.
 
 Contributions are welcome; start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [issues](https://github.com/LeoHChen/presence-bridge/issues). See [LICENSE](LICENSE).
+
+## Software license
+
+The original software is available under [MITNC-1.0](LICENSE), which excludes Anthropic and the other parties defined in Section 2.
